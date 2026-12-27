@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import "../Glyphs.js" as Glyphs
 
 // An app's themed icon, falling back to a glyph for its kind when the icon
@@ -11,7 +12,7 @@ Item {
   property string icon: ""
   property string kind: "app"
   property real size: Style.font.icon
-  property color foreground: Color.foreground
+  property color foreground: Commons.Color.foreground
   property string fontFamily: Style.font.menuFamily
 
   readonly property string source: {

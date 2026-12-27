@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "saidness.scenes",
   "name": "Scenes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "saidness",
   "license": "MIT",
   "description": "Save your desktop as a scene (every window, workspace, terminal directory and running TUI) and bring it all back with one key. Remembers the session before your last login too.",

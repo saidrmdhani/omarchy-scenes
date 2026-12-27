@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 import "../SceneModel.js" as SceneModel
 
 // Miniature of a scene: one screen-shaped tile per workspace, each window
@@ -8,8 +9,8 @@ Item {
   id: root
 
   property var scene: null
-  property color foreground: Color.foreground
-  property color accent: Color.accent
+  property color foreground: Commons.Color.foreground
+  property color accent: Commons.Color.accent
   property string fontFamily: Style.font.menuFamily
   property real tileHeight: Style.space(92)
   property real spacing: Style.space(14)

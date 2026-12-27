@@ -1,5 +1,6 @@
 import QtQuick
 import qs.Commons
+import qs.Commons as Commons
 
 // A keycap followed by what it does, for the overlay's footer.
 Row {
@@ -7,7 +8,7 @@ Row {
 
   property string keys: ""
   property string label: ""
-  property color foreground: Color.foreground
+  property color foreground: Commons.Color.foreground
   property string fontFamily: Style.font.menuFamily
 
   spacing: Style.space(6)

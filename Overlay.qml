@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Wayland
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "SceneModel.js" as SceneModel
 import "Glyphs.js" as Glyphs
@@ -49,13 +50,13 @@ Item {
     ? SceneModel.suggestName(root.service.current, root.scenes, root.home) : "Scene"
 
   // Theme: the clipboard, emoji picker and menu all share the [menu] surface.
-  property color background: Color.menu.background
-  property color foreground: Color.menu.text
-  property color border: Color.menu.border
-  property color scrim: Color.menu.scrim
-  property color selectedBackground: Color.menu.selectedBackground
-  property color selectedText: Color.menu.selectedText
-  property color accent: Color.accent
+  property color background: Commons.Color.menu.background
+  property color foreground: Commons.Color.menu.text
+  property color border: Commons.Color.menu.border
+  property color scrim: Commons.Color.menu.scrim
+  property color selectedBackground: Commons.Color.menu.selectedBackground
+  property color selectedText: Commons.Color.menu.selectedText
+  property color accent: Commons.Color.accent
   property var borderSpec: Border.surfaceSpec("menu", "border", border, Math.max(1, Style.space(2)))
   readonly property int cornerRadius: Style.cornerRadius
   property string fontFamily: Style.font.menuFamily
@@ -929,7 +930,7 @@ Item {
                       anchors.rightMargin: Style.space(10)
                       anchors.verticalCenter: parent.verticalCenter
                       text: SceneModel.windowDetail(winRow.modelData, root.home)
-                      color: winRow.modelData.kind === "unknown" ? Color.urgent : root.foreground
+                      color: winRow.modelData.kind === "unknown" ? Commons.Color.urgent : root.foreground
                       opacity: 0.5
                       font.family: root.fontFamily
                       font.pixelSize: Style.font.caption
